@@ -80,8 +80,8 @@ function Quiz({ user, setScore }) {
     }
 
     return (<div className="w-full h-screen flex flex-col justify-center items-center">
-        <h1 className="text-3xl font-bold mb-3">Quiz Page.....!</h1>
-        <h2 className="text-lg font-medium">{questionIndex + 1}. {questions[questionIndex].question}</h2>
+        <h1 className="text-3xl font-black mb-3 text-white">Quiz Page.....!</h1>
+        <h2 className="text-lg font-medium text-white px-5">{questionIndex + 1}. {questions[questionIndex].question}</h2>
         {questions[questionIndex].options.map((option, index) => {
             return (<button key={index} onClick={() => handleSubmit(option)} className="my-1 bg-white p-1 w-60 border border-black rounded hover:text-white hover:bg-black hover:border-white transition-all ease-in-out duration-300">{option}</button>)
         })}

@@ -4,5 +4,16 @@
 
 body {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background: linear-gradient(to right, lightblue);
+    background-image: url("https://img.freepik.com/free-vector/neon-quiz-show-frame-brick-wall_1308-181066.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        background-image: url("https://media.gettyimages.com/id/1428792471/video/questions-marks-animated-4k-chroma-key-loopable.jpg?s=640x640&k=20&c=NVrrUbjIsROPtezyXovnQA96E7p5i9MV_vvdZDSOVnA=");
+        background-size: contain;
+        background-repeat: repeat;
+    }
 }

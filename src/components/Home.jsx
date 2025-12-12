@@ -14,10 +14,10 @@ function Home({ user, setUser }) {
     }
 
     return (<div className="w-full h-screen flex flex-col justify-center items-center">
-        <h1 className="font-bold text-2xl sm:text-3xl">Welcome to Quiz App.....!</h1>
+        <h1 className="font-black text-2xl sm:text-3xl text-white">Welcome to Quiz App.....!</h1>
         <form className="text-center" onSubmit={handleSubmit}>
             <section className="my-5">
-                <label htmlFor="name" className="text-lg font-medium">Name: </label>
+                <label htmlFor="name" className="text-lg font-medium text-white">Name: </label>
                 <input type="text" name="name" id="name" onChange={handleChange} value={user} className="p-1 outline-none border border-white bg-white " required />
             </section>
             <button type="submit" disabled={user.length === 0} className="bg-blue-400 text-black py-1 px-5 cursor-pointer rounded border border-black font-medium disabled:opacity-50 hover:text-white hover:bg-blue-600 transition-all ease-in-out duration-300 hover:border-white">Submit</button>
